@@ -85,8 +85,24 @@ body {
     flex-direction: column;
     gap: 10px;
 }
-
-
+li:hover{
+    color: aqua;
+}
+button:hover{
+    width: 100px;
+    height: 50px;
+}
+.ball{
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background-color: crimson;
+            animation: move 1s infinite ease-in-out;
+            animation-direction: alternate ;
+        }
+a{
+    color: white;
+}
 @media (min-width: 576px) {
     body {
         grid-template-columns: 200px 1fr;
